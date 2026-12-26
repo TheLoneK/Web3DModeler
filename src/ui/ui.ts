@@ -42,7 +42,7 @@ export function buildUi(root: HTMLElement, make: (stage: HTMLElement, box: HTMLE
     joinFaces: { label: 'Join faces', key: 'O', run: () => app.joinFaces(), title: 'Turn the selected faces into one' },
     flip: { label: 'Flip normals', run: () => app.flip() },
     del: { label: 'Delete', key: 'Del', run: () => app.remove(), title: 'Delete and keep the surface closed' },
-    delOpen: { label: 'Delete, leave open', key: '⇧Del', run: () => app.remove(true), title: 'Delete the touching faces and leave an opening' },
+    delOpen: { label: 'Delete, no fill', key: '⇧Del', run: () => app.remove(true), title: 'Delete the touching faces and leave an opening' },
     separate: { label: 'Split off faces', run: () => app.separate(), title: 'Move the selected faces to a new model' },
     all: { label: 'All', key: 'A', run: () => app.selectWith('all') },
     none: { label: 'None', key: 'Esc', run: () => app.selectWith('none') },

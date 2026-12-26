@@ -41,9 +41,9 @@ kbd { font: 11px ui-monospace, Menlo, Consolas, monospace; color: var(--muted); 
 .side.right { border-right: 0; border-left: 1px solid var(--line); padding: 0; }
 .side h3 { margin: 12px 2px 5px; font-size: 11px; font-weight: 600; color: var(--muted); }
 .side h3:first-child { margin-top: 2px; }
-.tools { display: grid; gap: 3px; }
+.tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; }
 .tools button { display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 5px 8px; text-align: left; }
-.tools.two { grid-template-columns: 1fr 1fr; }
+.tools.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .stage { position: relative; overflow: hidden; }
 .stage canvas { display: block; position: absolute; inset: 0; touch-action: none; }
